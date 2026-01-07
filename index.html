@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Study Hub</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="lockScreen">
+<h1>🔒 Study Hub</h1>
+<input type="password" id="password" placeholder="Enter Password">
+<button onclick="unlock()">Unlock</button>
+<p id="error"></p>
+</div>
+
+<div id="app">
+<header>
+<h1>Study Hub</h1>
+<div class="top-right" id="clock">--:--</div>
+<nav>
+<button onclick="openYouTube()">YouTube</button>
+<button onclick="openTab('classes')">Classes</button>
+<button onclick="openTab('timer')">Timer</button>
+<button onclick="openTab('timetable')">Timetable</button>
+<button onclick="toggleFullScreen()">⛶ Focus</button>
+</nav>
+</header>
+
+<main>
+<iframe id="classes" src="https://web.classplusapp.com/store/course/756412?section=overview"></iframe>
+
+<div id="timer" class="timer-box">
+<h2>Study Timer</h2>
+<div id="time">25:00</div>
+<button onclick="startTimer()">Start</button>
+<button onclick="resetTimer()">Reset</button>
+</div>
+
+<div id="timetable" class="table-box">
+<h2>Exam Timetable</h2>
+<table>
+<tr><th>Date</th><th>Time</th><th>Subject</th></tr>
+<tr><td>Feb 13</td><td>2:00 PM</td><td>English Language</td></tr>
+<tr><td>Feb 16</td><td>2:00 PM</td><td>English Literature</td></tr>
+<tr><td>Feb 20</td><td>2:00 PM</td><td>Accounts</td></tr>
+<tr><td>Feb 27</td><td>2:00 PM</td><td>Commerce</td></tr>
+<tr><td>Mar 23</td><td>2:00 PM</td><td>Economics</td></tr>
+<tr><td>Mar 27</td><td>2:00 PM</td><td>Computer Science</td></tr>
+</table>
+</div>
+</main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
